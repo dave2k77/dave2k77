@@ -1,57 +1,64 @@
-# ABOUT ME
+# Davian R. Chin, FIMA
 
-<p>
-I am a scientific machine learning researcher studying physics and biological machine learning models that accurately mimic critical brain dynamics, as well as function-theoretic frameworks that effectively model the long-range dependence structure and scale-free dynamics signatures associated with neural signals originating in critical brain networks. This interdisciplinary approach combines the study of critical brain dynamics through the lens of functional analysis and operator theory, measure theory, fractional calculus, and multiscale dynamical systems, together with computational models based on differentiable and probabilistic programming, and brain- and physics- inspired neural network models.
+**PhD Researcher, Biomedical Engineering — University of Reading · Brain Embodiment Lab**
 
-As a STEM educator with 16 years of experience, I excel in educational leadership, machine learning applications, and technology-driven curricula across the US, UK, and Caribbean systems. I promote the development of analytical skills through technology-integrated teaching and seek positions in mathematics, physics, or computer science education.
-</p>
+Scientific machine learning researcher studying benchmark validity, fractional dynamical systems, and trustworthy statistical inference under contamination, nonstationarity, and heavy tails—paired with open-source, reproducible software and technical curricula.
 
-# ACADEMIC BACKGROUND
+[Website](https://davianrchin.com/) · [Research Org (`@drc-sciml-research-lab`)](https://github.com/drc-sciml-research-lab) · [ORCID](https://orcid.org/0009-0003-9434-3919) · [LinkedIn](https://www.linkedin.com/in/davianc) · [Email](mailto:d.r.chin@pgr.reading.ac.uk)
 
-## Academic
-My academic background is heavily mathematical, with a focus on pure and applied mathematics, computer science, theoretical physics, and bioengineering. In particular, 
-  <ul>
-    <li> real and complex analysis; measure theory
-    <li> functional analysis and operator theory
-    <li> general topology and differentiable manifolds
-    <li> ordinary and partial differential equations - neural fractional ODEs and SDEs
-    <li> stochastic processes, stochastic differential equations and neural fSDEs
-    <li> fractional calculus, fractional-order differential equations, and fractional neural networks 
-    <li> physics-informed machine learning and deep neural operator networks
-    <li> statistical analysis & distributions - heavy-tail distributions
-    <li> numerical and computational methods
-</ul>
-    
-## Education
-**PhD, Biomedical Engineering**
-University of Reading, Reading, United Kingdom | on-going (expected 2028)
+---
 
--   **Focus**: *Modelling of neural criticality in brain networks and biomarker analysis using fractional function spaces (Sobolev-Slobodeckij and Besov spaces), as well as multiscale physics- and biophysics-informed fractional neural operator learning*
--   **Core Studies**: Functional Analysis (fractional function spaces), Fractional Calculus & Fractional-Order Differential Equations, Stochastic Processes & Stochastic Differential Equations, Time Series Analysis & Forecasting, Statistical Analysis & Heavy-Tail Distributions, Graph & Physics-informed Neural Network Models, Differentiable and Probabilistic Programming.
+## Research Focus
 
-**MSc, Computer Science**
-University of East London, London, United Kingdom | 2023
+1. **Benchmark Validity & Calibration** — Auditing when classical long-range dependence estimators and uncertainty intervals break down under drift, contamination, and heavy tails (*The Variance Trap*, [`lrdbench`](https://github.com/drc-sciml-research-lab/lrdbench)).
+2. **Fractional Dynamical Systems & Probabilistic Inference** — Differentiable Caputo/Volterra–Lévy FSDEs, sum-of-exponentials resolvents, and Bayesian inference in JAX and BlackJAX ([`hpfracc`](https://github.com/drc-sciml-research-lab/hpfracc)).
+3. **Trustworthy Scientific ML & Neural Evaluation** — Null-relative dependence diagnostics, independent neural-mass out-of-distribution validation, and reproducible research software.
 
--   **Focus**: *Physics-informed machine learning models for modelling heat transfer diffusion models in solids*
--   **Core Studies**: Ordinary & Partial Differential Equations, Generalised 2D Heat Equation, Numerical Methods for PDEs, Artificial Intelligence & Machine Vision , Big Data Analytics & Machine Learning, Advanced Software Engineering, Cloud Computing.
+---
 
-**MA, Education**
-University of South Wales, Wales, United Kingdom | 2018
+## Research Software (`@drc-sciml-research-lab`)
 
--   **Focus**: *Integrating computational thinking, cross-curricular approaches, and real-world authenticity in mathematics education frameworks*
--   **Core Studies**: Managing Teaching, Learning and Assessment, Integrating ICT into the Teaching and Learning Processes, Understanding Learning Difficulties and Disabilities, Research Methodology for Education, Education Dissertation
+| Repository | Role | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| [`lrdbench`](https://github.com/drc-sciml-research-lab/lrdbench) | Reproducible benchmarking framework for long-range dependence estimators across synthetic, contaminated, and observational time series | Python | [Website](https://drc-sciml-research-lab.github.io/lrdbench/) · [Docs](https://lrdbench.readthedocs.io) · [DOI](https://doi.org/10.5281/zenodo.20937726) |
+| [`hpfracc`](https://github.com/drc-sciml-research-lab/hpfracc) | Differentiable fractional calculus and fractional dynamical systems library for scientific computing | Python / JAX | [Docs](https://drc-sciml-research-lab.github.io/hpfracc/) · [DOI](https://doi.org/10.5281/zenodo.25028960) |
+| [`fourier_pino_model`](https://github.com/drc-sciml-research-lab/fourier_pino_model) | Fourier Physics-Informed Neural Operator for 2D heat diffusion | Python / PyTorch | [Repository](https://github.com/drc-sciml-research-lab/fourier_pino_model) |
 
-**BSc, Mathematics, Computer Science**
-University of the West Indies, St. Andrew, Jamaica | 2008
+*(Earlier prototype [`fracres`](https://github.com/drc-sciml-research-lab/fracres) is retained as a historical reference; active fractional dynamics work lives in `hpfracc`.)*
 
--   **Focus**: *Pure & Applied Mathematics with Applications in Mathematical Modelling and Operations Research; Computational Thinking and Modelling with Applications to Real-World Systems*
--   **Core studies**: Real & Complex Analysis, Number Theory, Linear Algebra, Probability & Statistics, Differential Equations, Computer Programming, Software Engineering, Systems Engineering, Database Systems, Network Systems, Intelligent Systems.
+---
 
-# PROFESSIONAL AND TECHNICAL SKILLS
+## Technical Teaching, Curricula & SciML Tutorials (`@drc-sciml-research-lab`)
 
-**Programming & Tools**: Python, LaTeX, Markdown, MATLAB, R, C/C++, Git, Bash Scripting, SQL
+- **[`differentiable-probabilistic-programming-curriculum`](https://github.com/drc-sciml-research-lab/differentiable-probabilistic-programming-curriculum)** — Structured JAX & NumPyro curriculum spine, executable notebook laboratories, JSON-schema-validated syllabus metadata, and assessment rubrics.
+- **In staging (`sciml-biomedical-workbook`)** — Comprehensive workbook of 8 JAX / BlackJAX / `hpfracc` / `lrdbench` tutorials and 10 biomedical SciML capstone projects (v0.1.0 public release in preparation).
 
-**Scientific Computing**: Differentiable and Probabilistic Programming, Scientific Programming & Simulation, Statistical Programming & Data Analysis, Machine Learning Algorithms, Optimisation Techniques.
+---
 
-**Research**: Scientific/Technical Writing, Literature Reviews, Research Paper Analysis, Poster Design, Curriculum Design, Agentic Software Engineering and Research.
+## Selected Publications, Talks & Manuscripts in Preparation
 
+### Peer-Reviewed
+- D. Batic, D. Chin & M. Nowakowski (2011). *The repulsive nature of naked singularities from the point of view of Quantum Mechanics*. European Physical Journal C, 71, 1624. [doi:10.1140/epjc/s10052-011-1624-3](https://doi.org/10.1140/epjc/s10052-011-1624-3)
+
+### Talks & Posters
+- *Trustworthy methods for scientific discovery in critical brain research* — School of Biological Sciences ECR Symposium, University of Reading (July 2026).
+- *Fat-tail phenomena and long-memory processes in biological systems* — School of Biological Sciences & Biomedical Engineering Research Conference, University of Reading (2025).
+
+### Manuscripts in Preparation
+- *Benchmarking classical memory and scaling estimators under model mismatch and contamination*
+- *The Variance Trap: Conservation Laws, Horizon Limits, and Calibration Collapse in Long-Range Dependence Inference*
+- *`lrdbench`: A reproducible, mode-aware Python framework for benchmarking long-range dependence estimators*
+
+---
+
+## Technical Stack
+
+- **Scientific ML & Probabilistic Computing:** `Python`, `JAX`, `BlackJAX`, `NumPyro`, `Optax`, `PyTorch`
+- **Systems & Engineering:** `C / C++`, `Rust`, `Git`, `CI/CD`
+- **Research & Writing:** `LaTeX`, `Markdown`, reproducible experiment manifests, automated verification suites
+
+---
+
+> Independent technical consulting & verification-first engineering: [davianrchin.com/#consulting](https://davianrchin.com/#consulting) · [@neuryte-engineering-lab](https://github.com/neuryte-engineering-lab)
+
+*Research software notice: All biomedical, EEG, and neural-mass software and models maintained here are strictly non-clinical research and training tools, not medical or diagnostic devices.*
